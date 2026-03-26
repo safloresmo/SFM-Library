@@ -1,0 +1,15 @@
+# KiCad
+*.bak
+*.kicad_pcb-bak
+*.sch-bak
+*-backups/
+fp-info-cache
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor
+*.swp
+*~
